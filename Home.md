@@ -32,3 +32,5 @@ in italiano, ma potrei tradurle in futuro.
 * [Guida iniziale SIS](https://github.com/mario33881/betterSIS/wiki/Guida-iniziale-SIS)
 * [betterSIS: la shell moderna per SIS](https://github.com/mario33881/betterSIS/wiki/betterSIS:-la-shell-moderna-per-SIS)
 * [siswrapper: il wrapper per automatizzare SIS con Python 🢡](https://github.com/mario33881/betterSIS/wiki/siswrapper:-il-wrapper-per-automatizzare-SIS-con-Python)
+* [Syntax Highlighting per file BLIF 🢡](https://github.com/mario33881/betterSIS/wiki/Syntax-Highlighting-per-file-BLIF)
+    > Elenca delle estensioni per vari editor di testo per aggiungere supporto ai file BLIF
