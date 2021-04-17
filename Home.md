@@ -10,6 +10,7 @@ written in italian, but I might translate
 them in the future.
 > Feel free to help if you desire so.
 
+> You can also ask/help to create a new wiki page about something SIS/betterSIS related (use Github Issues for that)
 ---
 
 Benvenuto nella wiki di betterSIS!
@@ -22,7 +23,10 @@ delle pagine della wiki verranno scritte
 in italiano, ma potrei tradurle in futuro.
 > Se desideri aiutarmi nella traduzione, non esitare!.
 
+> Puoi anche chiedere/aiutarmi a creare una nuova pagina sulla wiki inerente a SIS/betterSIS (usare Github Issues per questo scopo)
+
 ## Indice ![Italiano](https://raw.githubusercontent.com/mario33881/progetto_100/master/images/Italy%402x.svg?sanitize=true)
 
 * [Introduzione a SIS](https://github.com/mario33881/betterSIS/wiki/Introduzione-a-SIS)
 * [Installazione SIS](https://github.com/mario33881/betterSIS/wiki/Installazione-SIS)
+* [Guida iniziale SIS](https://github.com/mario33881/betterSIS/wiki/Guida-iniziale-SIS)
