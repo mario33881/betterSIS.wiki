@@ -86,7 +86,7 @@ Le funzionalita' incluse sono:
 
 <div align=center>
 
-[🢠 siswrapper: il wrapper per automatizzare SIS con Python](https://github.com/mario33881/betterSIS/wiki/siswrapper:-il-wrapper-per-automatizzare-SIS-con-Python) &nbsp; | &nbsp; Errori frequenti SIS 🢡 (DA SCRIVERE)
+[🢠 siswrapper: il wrapper per automatizzare SIS con Python](https://github.com/mario33881/betterSIS/wiki/siswrapper:-il-wrapper-per-automatizzare-SIS-con-Python) &nbsp; | &nbsp; [Errori e Warning in SIS 🢡](https://github.com/mario33881/betterSIS/wiki/Errori-e-Warning-in-SIS)
 
 [🗎 Torna all'indice](https://github.com/mario33881/betterSIS/wiki#indice-)
 
