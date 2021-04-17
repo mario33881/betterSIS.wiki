@@ -18,7 +18,7 @@ Questa pagina contiene documentazione di SIS che ho trovato online:
 
 <div align=center>
 
-[🢠 Errori e Warning in SIS](https://github.com/mario33881/betterSIS/wiki/Errori-e-Warning-in-SIS) &nbsp; | &nbsp; Automazione test in SIS 🢡 (DA SCRIVERE)
+[🢠 Errori e Warning in SIS](https://github.com/mario33881/betterSIS/wiki/Errori-e-Warning-in-SIS) &nbsp; | &nbsp; [Automazione semplice in SIS 🢡](https://github.com/mario33881/betterSIS/wiki/Semplice-automazione-in-SIS)
 
 [🗎 Torna all'indice](https://github.com/mario33881/betterSIS/wiki#indice-)
 
