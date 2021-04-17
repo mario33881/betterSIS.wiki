@@ -170,7 +170,7 @@ La keyword ```.end``` indica la fine del componente definito a partire dalla key
 
 <div align=center>
 
-[🢠 Installazione SIS](https://github.com/mario33881/betterSIS/wiki/Installazione-SIS) &nbsp; | &nbsp; betterSIS: la shell moderna per SIS 🢡 (DA SCRIVERE)
+[🢠 Installazione SIS](https://github.com/mario33881/betterSIS/wiki/Installazione-SIS) &nbsp; | &nbsp; [betterSIS: la shell moderna per SIS 🢡](https://github.com/mario33881/betterSIS/wiki/betterSIS:-la-shell-moderna-per-SIS)
 
 [🗎 Torna all'indice](https://github.com/mario33881/betterSIS/wiki#indice-)
 
