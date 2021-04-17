@@ -16,7 +16,7 @@ Per altri dettagli su siswrapper visitare il suo repository Github [cliccando qu
 
 <div align=center>
 
-[🢠 betterSIS: la shell moderna per SIS](https://github.com/mario33881/betterSIS/wiki/betterSIS:-la-shell-moderna-per-SIS) &nbsp; | &nbsp; Syntax Highlighting per file BLIF 🢡 (DA SCRIVERE)
+[🢠 betterSIS: la shell moderna per SIS](https://github.com/mario33881/betterSIS/wiki/betterSIS:-la-shell-moderna-per-SIS) &nbsp; | &nbsp; [Syntax Highlighting per file BLIF 🢡](https://github.com/mario33881/betterSIS/wiki/Syntax-Highlighting-per-file-BLIF)
 
 [🗎 Torna all'indice](https://github.com/mario33881/betterSIS/wiki#indice-)
 
