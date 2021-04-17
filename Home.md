@@ -30,3 +30,4 @@ in italiano, ma potrei tradurle in futuro.
 * [Introduzione a SIS](https://github.com/mario33881/betterSIS/wiki/Introduzione-a-SIS)
 * [Installazione SIS](https://github.com/mario33881/betterSIS/wiki/Installazione-SIS)
 * [Guida iniziale SIS](https://github.com/mario33881/betterSIS/wiki/Guida-iniziale-SIS)
+* [betterSIS: la shell moderna per SIS](https://github.com/mario33881/betterSIS/wiki/betterSIS:-la-shell-moderna-per-SIS)
