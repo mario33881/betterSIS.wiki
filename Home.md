@@ -37,3 +37,4 @@ in italiano, ma potrei tradurle in futuro.
 * [Errori e Warning in SIS](https://github.com/mario33881/betterSIS/wiki/Errori-e-Warning-in-SIS)
 * [Documentazione SIS online](https://github.com/mario33881/betterSIS/wiki/Documentazione-SIS-online)
     > Elenca risorse che ho trovato online relative a SIS
+* [Automazione semplice in SIS](https://github.com/mario33881/betterSIS/wiki/Semplice-automazione-in-SIS)
