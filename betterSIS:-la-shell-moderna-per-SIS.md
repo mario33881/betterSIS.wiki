@@ -39,7 +39,7 @@ Per maggiori dettagli su questo ed altri metodi di installazione accedere al rep
 
 <div align=center>
 
-[🢠 Guida iniziale SIS](https://github.com/mario33881/betterSIS/wiki/Guida-iniziale-SIS) &nbsp; | &nbsp; siswrapper: il wrapper per SIS scritto in Python 🢡 (DA SCRIVERE)
+[🢠 Guida iniziale SIS](https://github.com/mario33881/betterSIS/wiki/Guida-iniziale-SIS) &nbsp; | &nbsp; [siswrapper: il wrapper per automatizzare SIS con Python 🢡](https://github.com/mario33881/betterSIS/wiki/siswrapper:-il-wrapper-per-automatizzare-SIS-con-Python)
 
 [🗎 Torna all'indice](https://github.com/mario33881/betterSIS/wiki#indice-)
 
