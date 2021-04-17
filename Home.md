@@ -24,7 +24,4 @@ in italiano, ma potrei tradurle in futuro.
 
 ## Indice ![Italiano](https://raw.githubusercontent.com/mario33881/progetto_100/master/images/Italy%402x.svg?sanitize=true)
 
-Per ora qui non c'e' niente!
-
-Verranno aggiunti collegamenti nell'indice
-quando verranno aggiunte nuove pagine.
+* [Introduzione a SIS](https://github.com/mario33881/betterSIS/wiki/Introduzione-a-SIS)
