@@ -41,18 +41,11 @@ effettivamente migliorato area/ritardo.
 * Scrivere su file (o visualizzare) il risultato delle ottimizzazioni e/o mappatura.
 
 <br>
-<center>
 
-<p align=center>
+<div align=center>
 
-[🢠 Indice](https://github.com/mario33881/betterSIS/wiki#indice-) &nbsp; | &nbsp; Guida all'installazione 🢡 (da scrivere)
-
-</p>
-
-<p style="text-align: center;">
+[🢠 Indice](https://github.com/mario33881/betterSIS/wiki#indice-) &nbsp; | &nbsp; [Guida all'installazione di SIS 🢡](https://github.com/mario33881/betterSIS/wiki/Installazione-SIS)
 
 [🗎 Torna all'indice](https://github.com/mario33881/betterSIS/wiki#indice-)
 
-</p>
-
-</center>
+</div>
