@@ -34,3 +34,4 @@ in italiano, ma potrei tradurle in futuro.
 * [siswrapper: il wrapper per automatizzare SIS con Python 🢡](https://github.com/mario33881/betterSIS/wiki/siswrapper:-il-wrapper-per-automatizzare-SIS-con-Python)
 * [Syntax Highlighting per file BLIF 🢡](https://github.com/mario33881/betterSIS/wiki/Syntax-Highlighting-per-file-BLIF)
     > Elenca delle estensioni per vari editor di testo per aggiungere supporto ai file BLIF
+* [Errori e Warning in SIS](https://github.com/mario33881/betterSIS/wiki/Errori-e-Warning-in-SIS)
