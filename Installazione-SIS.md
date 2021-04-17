@@ -70,7 +70,7 @@ Ora e' possibile iniziare a progettare sistemi digitali utilizzando SIS.
 
 <div align=center>
 
-[🢠 Introduzione a SIS](https://github.com/mario33881/betterSIS/wiki/Introduzione-a-SIS) &nbsp; | &nbsp; Guida iniziale SIS 🢡 (DA SCRIVERE)
+[🢠 Introduzione a SIS](https://github.com/mario33881/betterSIS/wiki/Introduzione-a-SIS) &nbsp; | &nbsp; [Guida iniziale SIS 🢡](https://github.com/mario33881/betterSIS/wiki/Guida-iniziale-SIS)
 
 [🗎 Torna all'indice](https://github.com/mario33881/betterSIS/wiki#indice-)
 
