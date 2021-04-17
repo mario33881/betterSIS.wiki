@@ -505,7 +505,7 @@ tra file Windows e Linux (ad esempio se si sta scrivendo i file BLIF su Windows 
 
 <div align=center>
 
-[🢠 Syntax Highlighting per file BLIF](https://github.com/mario33881/betterSIS/wiki/Syntax-Highlighting-per-file-BLIF) &nbsp; | &nbsp; Documentazione SIS online 🢡 (DA SCRIVERE)
+[🢠 Syntax Highlighting per file BLIF](https://github.com/mario33881/betterSIS/wiki/Syntax-Highlighting-per-file-BLIF) &nbsp; | &nbsp; [Documentazione SIS online 🢡 ](https://github.com/mario33881/betterSIS/wiki/Documentazione-SIS-online)
 
 [🗎 Torna all'indice](https://github.com/mario33881/betterSIS/wiki#indice-)
 
