@@ -11,6 +11,11 @@ them in the future.
 > Feel free to help if you desire so.
 
 > You can also ask/help to create a new wiki page about something SIS/betterSIS related (use Github Issues for that)
+
+You can read more about betterSIS's code on readthedocs by [clicking here](https://bettersis.readthedocs.io/en/latest/readme.html).
+
+There are also some tutorials on readthedocs (in italian): [click here](https://bettersis.readthedocs.io/en/latest/tutorials/tutorials.html)
+
 ---
 
 Benvenuto nella wiki di betterSIS!
@@ -25,16 +30,6 @@ in italiano, ma potrei tradurle in futuro.
 
 > Puoi anche chiedere/aiutarmi a creare una nuova pagina sulla wiki inerente a SIS/betterSIS (usare Github Issues per questo scopo)
 
-## Indice ![Italiano](https://raw.githubusercontent.com/mario33881/progetto_100/master/images/Italy%402x.svg?sanitize=true)
+Puoi leggere piu' informazioni riguardo al codice di betterSIS su readthedocs [cliccando qui](https://bettersis.readthedocs.io/en/latest/readme.html).
 
-* [Introduzione a SIS](https://github.com/mario33881/betterSIS/wiki/Introduzione-a-SIS)
-* [Installazione SIS](https://github.com/mario33881/betterSIS/wiki/Installazione-SIS)
-* [Guida iniziale SIS](https://github.com/mario33881/betterSIS/wiki/Guida-iniziale-SIS)
-* [betterSIS: la shell moderna per SIS](https://github.com/mario33881/betterSIS/wiki/betterSIS:-la-shell-moderna-per-SIS)
-* [siswrapper: il wrapper per automatizzare SIS con Python](https://github.com/mario33881/betterSIS/wiki/siswrapper:-il-wrapper-per-automatizzare-SIS-con-Python)
-* [Syntax Highlighting per file BLIF](https://github.com/mario33881/betterSIS/wiki/Syntax-Highlighting-per-file-BLIF)
-    > Elenca delle estensioni per vari editor di testo per aggiungere supporto ai file BLIF
-* [Errori e Warning in SIS](https://github.com/mario33881/betterSIS/wiki/Errori-e-Warning-in-SIS)
-* [Documentazione SIS online](https://github.com/mario33881/betterSIS/wiki/Documentazione-SIS-online)
-    > Elenca risorse che ho trovato online relative a SIS
-* [Automazione semplice in SIS](https://github.com/mario33881/betterSIS/wiki/Semplice-automazione-in-SIS)
+Ci sono anche dei tutorial riguardanti SIS e betterSIS su readthedocs (in italiano): [clicca qui per vedere i tutorial](https://bettersis.readthedocs.io/en/latest/tutorials/tutorials.html)
